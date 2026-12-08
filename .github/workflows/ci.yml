@@ -22,7 +22,7 @@ jobs:
       - name: Check JavaScript syntax
         run: node --check main.js
       - name: Run unit tests
-        run: node --test tests/
+        run: node --test tests/*.test.mjs
       - name: Check required form controls and local assets
         run: |
           node --input-type=module <<'NODE'
