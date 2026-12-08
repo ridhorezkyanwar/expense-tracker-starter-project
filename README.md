@@ -25,6 +25,16 @@ Then visit [http://localhost:8000](http://localhost:8000).
 
 No build step or package manager is required. A deployed static demo is available at https://expense-tracker-demo-ashen.vercel.app/.
 
+## Tests
+
+The pure helpers and form behaviour are covered by Node's built-in test runner:
+
+```bash
+node --test tests/
+```
+
+No npm packages are installed. CI runs the same command together with the static HTML checks.
+
 ## Data and security limitations
 
 - This is a learning demo, not a financial service.
